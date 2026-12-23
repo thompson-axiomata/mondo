@@ -1,3 +1,21 @@
+## Mondo Disease Ontology · Independent study guide
+
+[Open Mondo · Cardiomyopathies in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#mondo-cardiomyopathies) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mondo/) · [Publisher resource](https://mondo.monarchinitiative.org/)
+
+Compare cardiomyopathy classes across disease vocabularies. Check the source before reusing mappings.
+
+```mermaid
+flowchart LR
+    A["Disease concept"] -->|"has broader class"| B["Disease family"]
+    B -->|"grouped by"| C["Organ system"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [monarch-initiative/mondo](https://github.com/monarch-initiative/mondo) at [`d3bc0dad65`](https://github.com/monarch-initiative/mondo/commit/d3bc0dad651858df2599eb0244430855f8c959b0). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 ![Build Status](https://github.com/monarch-initiative/mondo/workflows/CI/badge.svg) <img width="100px" src="http://mirrors.creativecommons.org/presskit/buttons/80x15/png/by.png" alt="CC BY 4.0">
 
 <img src="https://github.com/jmcmurry/closed-illustrations/blob/master/logos/mondo-logos/mondo_logo_black-banner.png"/>
