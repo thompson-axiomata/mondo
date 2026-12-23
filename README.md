@@ -1,6 +1,8 @@
 ## Mondo Disease Ontology · Independent study guide
 
-[Open Mondo · Cardiomyopathies in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#mondo-cardiomyopathies) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mondo/) · [Publisher resource](https://mondo.monarchinitiative.org/)
+[Explore Mondo Disease Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#mondo-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#mondo-cardiomyopathies) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mondo/) · [Publisher resource](https://mondo.monarchinitiative.org/)
+
+v2026-12-01 · 2026-12-01 · Monarch Initiative. Includes 36,176 MONDO identifiers plus imported classes. [Publisher download](https://github.com/monarch-initiative/mondo/releases/download/v2026-12-01/mondo.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 Compare cardiomyopathy classes across disease vocabularies. Check the source before reusing mappings.
 
