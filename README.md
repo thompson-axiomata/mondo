@@ -4,6 +4,16 @@
 
 v2026-12-01 · 2026-12-01 · Monarch Initiative. Includes 36,176 MONDO identifiers plus imported classes. [Publisher download](https://github.com/monarch-initiative/mondo/releases/download/v2026-12-01/mondo.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/mondo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/mondo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Mondo Disease Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/mondo/) · 31,902 classes, 2 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/mondo.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/mondo> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/mondo/> |
+| **License** | [CC BY 4.0](https://obofoundry.org/ontology/mondo.html) |
+
 Compare cardiomyopathy classes across disease vocabularies. Check the source before reusing mappings.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [monarch-initiative/mondo](https://github.com/monarch-initiative/mondo) at [`fb49f93ed3`](https://github.com/monarch-initiative/mondo/commit/fb49f93ed313f82e180657eafa65c59fc0dad91a). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/mondo/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=mondo">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=mondo">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=mondo">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=mondo">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=mondo">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=mondo">Book a call</a></p>
 
 ---
 
