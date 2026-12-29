@@ -9,6 +9,8 @@ This is the repository for managing the Mondo Disease Ontology (Mondo). Mondo ai
  * **Mondo website**: https://mondo.monarchinitiative.org/
  * **OBO Foundry Mondo page**: http://obofoundry.org/ontology/mondo.html
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## Identifiers
 
 Concepts in Mondo are represented by URIs like http://purl.obolibrary.org/obo/MONDO_0005015 or by
