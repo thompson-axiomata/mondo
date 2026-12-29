@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [monarch-initiative/mondo](https://github.com/monarch-initiative/mondo) at [`fb49f93ed3`](https://github.com/monarch-initiative/mondo/commit/fb49f93ed313f82e180657eafa65c59fc0dad91a). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [monarch-initiative/mondo](https://github.com/monarch-initiative/mondo) at [`fb49f93ed3`](https://github.com/monarch-initiative/mondo/commit/fb49f93ed313f82e180657eafa65c59fc0dad91a). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
