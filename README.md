@@ -1,8 +1,12 @@
-## Mondo Disease Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Mondo Disease Ontology · Independent study guide
 
 [Explore Mondo Disease Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#mondo-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#mondo-cardiomyopathies) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/mondo/) · [Publisher resource](https://mondo.monarchinitiative.org/)
 
 v2026-12-01 · 2026-12-01 · Monarch Initiative. Includes 36,176 MONDO identifiers plus imported classes. [Publisher download](https://github.com/monarch-initiative/mondo/releases/download/v2026-12-01/mondo.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Mondo Disease Ontology architecture: top level, reused ontologies, diseases"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/mondo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/mondo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Mondo Disease Ontology, 32 of its best-connected classes"></a></p>
 
@@ -90,4 +94,3 @@ Please use this GitHub repository's [Issue tracker](https://github.com/monarch-i
 ## Acknowledgements
 
 This ontology repository was created using the [ontology starter kit](https://github.com/INCATools/ontology-starter-kit)
-
